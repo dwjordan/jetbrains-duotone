@@ -1,0 +1,19 @@
+<idea-plugin>
+    <id>com.dwjordan.duotone</id>
+    <name>DuoTone</name>
+    <version>0.1.0</version>
+    <vendor email="jordan.davidw@gmail.com" url="https://github.com/dwjordan">dwjordan</vendor>
+    <description><![CDATA[
+        DuoTone themes for JetBrains IDEs. A port of the DuoTone theme family originally created
+        for Atom by <a href="https://github.com/simurai">simurai</a>, based on the VS Code port by
+        <a href="https://github.com/sallar">Sallar Kaboli</a>. Includes dark and light variants.
+    ]]></description>
+    <change-notes><![CDATA[
+        <b>0.1.0</b> — Initial release: DuoTone Light Sky
+    ]]></change-notes>
+    <idea-version since-build="241"/>
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.dwjordan.duotone.light.sky"
+                       path="/themes/DuoTone_Light_Sky.theme.json"/>
+    </extensions>
+</idea-plugin>
